@@ -27,6 +27,7 @@
 - **飞龙project <https://schale.top/>**
 - **tomorinao-www <https://ghpage.wwnao.xyz>**
 - **Mornikar <https://mornikar.github.io/Mornikar/>**
+- **juicer <https://juicer0801.netlify.app/>**
 
 <!-- - **Dr.LingYun: <https://dr-lingyun.gitee.io/>** -->
 <!-- - **Dr.XIMU：<http://www.ligzs.com/>** -->
