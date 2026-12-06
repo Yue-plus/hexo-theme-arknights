@@ -720,6 +720,16 @@ post-index: true/false
 reward: true/false
 ```
 
+### 文章置顶
+
+在文章的 Front-matter 中设置 `sticky` 即可将文章置顶到首页，数值越大越靠前：
+
+```yaml
+sticky: 100
+```
+
+该排序由 [`hexo-generator-index`](https://github.com/hexojs/hexo-generator-index) 提供；主题会在首页的置顶文章标题旁显示置顶标识。
+
 ## 额外标签
 
 ### admonition
